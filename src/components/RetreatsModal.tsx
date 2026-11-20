@@ -16,6 +16,7 @@ interface RetreatItem {
   location: string;
   price?: number;
   priceLabel?: string;
+  priceNote?: string;
   badge: string;
   badgeColor?: string;
   posterBg?: string;
@@ -58,8 +59,9 @@ const RETREATS: RetreatItem[] = [
     title: 'Víkendový pobyt s jógou',
     date: '12. 3. – 14. 3. 2027',
     location: 'Hotel Kopanice – Žítková',
-    price: 4300,
+    price: 4400,
     priceLabel: 'Cena:',
+    priceNote: 'do 31. 12. 2026, potom 4 600 Kč',
     badge: 'Volná místa',
     badgeColor: 'bg-[#65744B]',
     posterBg: 'bg-[#38281E]',
@@ -272,10 +274,17 @@ export const RetreatsModal: React.FC<RetreatsModalProps> = ({
                               <div className="flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-[#E2DAD0]">
                                 <div>
                                   <span className="text-xs text-[#56514A]">{retreat.priceLabel || 'Cena:'}</span>
-                                  <div className="font-serif text-2xl font-bold text-[#24211D]">
-                                    {typeof retreat.price === 'number'
-                                      ? `${retreat.price.toLocaleString('cs-CZ')} Kč`
-                                      : 'Vstup volný'}
+                                  <div className="flex flex-wrap items-baseline gap-x-2">
+                                    <span className="font-serif text-2xl font-bold text-[#24211D]">
+                                      {typeof retreat.price === 'number'
+                                        ? `${retreat.price.toLocaleString('cs-CZ')} Kč`
+                                        : 'Vstup volný'}
+                                    </span>
+                                    {retreat.priceNote && (
+                                      <span className="text-xs sm:text-sm font-medium text-[#56514A]">
+                                        {retreat.priceNote}
+                                      </span>
+                                    )}
                                   </div>
                                 </div>
 
@@ -326,7 +335,7 @@ export const RetreatsModal: React.FC<RetreatsModalProps> = ({
                       <span>•</span>
                       <span className="font-bold text-[#65744B]">
                         {typeof activeRetreat.price === 'number'
-                          ? `${activeRetreat.price.toLocaleString('cs-CZ')} Kč`
+                          ? `${activeRetreat.price.toLocaleString('cs-CZ')} Kč${activeRetreat.priceNote ? ` (${activeRetreat.priceNote})` : ''}`
                           : 'Vstup volný'}
                       </span>
                     </div>
