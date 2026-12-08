@@ -70,14 +70,14 @@ const RETREATS: RetreatItem[] = [
     badgeColor: 'bg-[#65744B]',
     posterBg: 'bg-[#C49D66]',
     image: IMAGES.zitkovaPoster,
-    description: 'Víkendový pobyt s jógou v kouzelné a tajuplné krajině Bílých Karpat na Žítkové. Čeká vás harmonická jógová praxe obohacená o aromaterapii, společná procházka malebnou krajinou Žítkovských bohyní, lahodná polopenze a ničím nerušený odpočinek ve vířivce a hotelovém wellness.',
+    description: 'Víkendový pobyt s jógou v kouzelné a tajuplné krajině Bílých Karpat na Žítkové. Čeká vás harmonická jógová praxe obohacená o aromaterapii, společná procházka malebnou krajinou Žítkovských bohyní, lahodná polopenze a ničím nerušený odpočinek ve vířivce.',
     highlights: [
       'Ubytování na 2 noci',
       'Polopenzi',
       '7 lekcí jógy',
       'Lekce s aromaterapií',
       'Procházku po malebné krajině Žítkovských bohyní',
-      'Neomezený vstup do vířivky a wellness / saunového světa',
+      'Vstup do vířivky',
       'Místní poplatek v ceně',
       'Min. počet účastníků: 10'
     ],
