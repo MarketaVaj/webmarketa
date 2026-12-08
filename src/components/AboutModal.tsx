@@ -135,11 +135,11 @@ export const AboutModal: React.FC<AboutModalProps> = ({
                   </p>
 
                   <p className="leading-relaxed">
-                    Po cca 5ti letech praxe přišel dotaz od mojí lektorky na instruktorský kurz, který jsem brala jako fajn příležitost na prohloubení své vlastní jógové praxe. Postupem času, malými krůžky, přicházeli první lekce v Brně a po Covidovém stěhování a vlastní lekce ve Strážnici. Ze začátku to byly spíše &quot;skromé lekce&quot;, kdy přišel jeden, dva a maximálně tři účastníci, ale po letech se Strážnická jógová komunita začala rozrůstat.
+                    Po cca 5ti letech praxe přišel dotaz od mojí lektorky na instruktorský kurz, který jsem brala jako fajn příležitost na prohloubení své vlastní jógové praxe. Postupem času, malými krůžky, přicházeli první lekce v Brně a po Covidovém stěhování a vlastní lekce ve Strážnici. Ze začátku to byly spíš &quot;skromné lekce&quot;, kdy přišel jeden, dva a maximálně tři účastníci, ale po letech se Strážnická jógová komunita začala rozrůstat.
                   </p>
 
                   <p className="leading-relaxed">
-                    Pro mně obrosvký závazek a chuť posouvat svou vlastní praxi, své znalosti, a zkušenosti dál a dál a moci je předávat ostatním. Je to nekončící process, člověk je věčným studentem, ale je to krásná cesta poznání, pomoci a předávání ostatním zároveň.
+                    Pro mně obrovský závazek a chuť posouvat svou vlastní praxi, své znalosti, a zkušenosti dál a dál a moci je předávat ostatním. Je to nekončící process, člověk je věčným studentem, ale je to krásná cesta poznání, pomoci a předávání ostatním zároveň.
                   </p>
                 </div>
 

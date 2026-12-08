@@ -29,7 +29,7 @@ export const IMAGES = {
   voucherDesign2,
   voucherDesign3,
   indiePoster: '/assets/aistudio/Indie_Vaj_nerov__A3_8535b793.jpg',
-  zitkovaPoster: '/assets/aistudio/__tkov__2027_11f80a8c.png',
-  detskaJogaPoster: '/assets/aistudio/den_d_tsk__j_gy_d41b1d93.png',
+  zitkovaPoster: '/assets/aistudio/__tkov__2027_b6336963.png',
+  detskaJogaPoster: '/assets/aistudio/den_d_tsk__j_gy_766ce196.png',
   templeAbout: '/assets/aistudio/76072_63e040d3.jpg',
 };

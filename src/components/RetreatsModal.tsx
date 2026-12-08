@@ -100,7 +100,7 @@ const RETREATS: RetreatItem[] = [
     highlights: [
       '9:15 Děti s rodiči (1–4 roky)',
       '10:00 Děti 4–7 let',
-      '11:00 Děti s dospělí (4–7 roků)',
+      '11:00 Děti a dospělí (4–7 roků)',
       '14:00 Děti 8–13 let',
       '15:00 Děti a dospělí (8–13 let)'
     ],
@@ -117,7 +117,7 @@ const RETREATS: RetreatItem[] = [
     badgeColor: 'bg-[#65744B]',
     posterBg: 'bg-[#1E434C]',
     image: IMAGES.indiePoster,
-    description: 'Beseda, která vám přiblíží kousek obrovské a fascinující země plné kontrastů. Země, kde historické památky berou dech a nad jejich velkolepostí se nepřestáváte ptát: Jak tohle mohl někdo postavit? Představí vám kus jógového světa, protože v zemi má tato praxe hluboké kořeny, a zároveň vám ukáže jinou tvář Indie – rušnou, hlasitou a neustále v pohybu. Ulice plné lidí, aut a všudypřítomných tuktuků vytvářející nezaměnitelný chaos, ve kterém se mísí troubení, pouliční ruch a každodenní život milionů lidí. A co by to byla za beseda bez zmínky o místní kuchyni. Tu nelze přehlédnout, voňavá, pestrá, plná koření a překvapivých chutí. Dobré jídlo se zde stává zážitkem samo o sobě a přiměje vás zpomalit a zapomenout na hluk přelidněných ulic.',
+    description: 'Beseda, která vám přiblíží kousek obrovské a fascinující země plné kontrastů. Země, kde historické památky berou dech a nad jejich velkolepostí se nepřestáváte ptát: Jak tohle mohl někdo postavit? Představí vám kus jógového světa, protože v zemi má tato praxe hluboké kořeny, a zároveň vám ukáže jinou tvář Indie – rušnou, hlasitou a neustále v pohybu. Ulice plné lidí, aut a všudypřítomných tuktuků vytvářející nezaměnitelný chaos, ve kterém se mísí troubení, pouliční ruch a každodenní život milionů lidí. A co by to byla za beseda bez zmínky o místní kuchyni. Tu nelze přehlédnout, jak je voňavá a pestrá, plná koření a překvapivých chutí. Dobré jídlo se zde stává zážitkem samo o sobě a přiměje vás zpomalit a zapomenout na hluk přelidněných ulic.',
     noReservation: true
   }
 ];
