@@ -4,7 +4,6 @@ import mountainImage from './images/mountain_retreat_1785508189902.jpg';
 import lessonImage from './images/yoga_lesson_1785508201179.jpg';
 import journalImage from './images/journal_about_1785508214145.jpg';
 import voucherImage from './images/gift_voucher_1785508227216.jpg';
-import posterImage from './images/joga_pobyt_Luhacovice20.-22.11.2026.png';
 import pobytyImage from './images/pobyty.jpg';
 import sobotniPosterImage from './images/sobota 15.8..png';
 import voucherDesign1 from './images/beige.png';
@@ -21,7 +20,7 @@ export const IMAGES = {
   lesson: '/assets/aistudio/tenerife_aafdfe61.jpg',
   journal: '/assets/aistudio/76072_63e040d3.jpg',
   voucher: voucherImage,
-  poster: posterImage,
+  poster: '/assets/aistudio/Luha_ovice_2027_d47fcd74.png',
   pobyty: pobytyImage,
   sobotniPoster: sobotniPosterImage,
   outdoor: outdoorImage,
@@ -30,6 +29,7 @@ export const IMAGES = {
   voucherDesign2,
   voucherDesign3,
   indiePoster: '/assets/aistudio/Indie_Vaj_nerov__A3_8535b793.jpg',
-  zitkovaPoster: '/assets/aistudio/__tkov__2027_d01f46f2.png',
+  zitkovaPoster: '/assets/aistudio/__tkov__2027_11f80a8c.png',
+  detskaJogaPoster: '/assets/aistudio/den_d_tsk__j_gy_d41b1d93.png',
   templeAbout: '/assets/aistudio/76072_63e040d3.jpg',
 };

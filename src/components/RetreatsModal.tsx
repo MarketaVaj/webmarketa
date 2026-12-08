@@ -16,6 +16,7 @@ interface RetreatItem {
   location: string;
   price?: number;
   priceLabel?: string;
+  priceText?: string;
   priceNote?: string;
   badge: string;
   badgeColor?: string;
@@ -31,28 +32,31 @@ interface RetreatItem {
 
 const RETREATS: RetreatItem[] = [
   {
-    id: 'r-nivamare',
+    id: 'r-nivamare-2027',
     title: 'Wellness pobyt s jógou',
-    date: '20. 11. – 22. 11. 2026',
+    date: '5. 2. – 7. 2. 2027',
     location: 'Wellness hotel Nivamare Luhačovice',
     price: 4700,
-    priceLabel: 'Celková cena pobytu:',
-    badge: '1 volné místo',
-    badgeColor: 'bg-[#C05621]',
-    posterBg: 'bg-[#1E434C]',
+    priceLabel: 'Cena:',
+    priceNote: 'do 20. 12., potom 5 000 Kč',
+    badge: 'Volná místa',
+    badgeColor: 'bg-[#65744B]',
+    posterBg: 'bg-[#7A6351]',
     image: IMAGES.poster,
-    description: 'Předvánoční zklidnění naplněné jógou, se dvěma lektorkami, wellness odpočinkem a to vše v krásném prostředí Luhačovické přehrady.',
+    description: 'Zimní víkendový pobyt s jógou v krásném prostředí Wellness hotelu Nivamare v Luhačovicích. Čeká vás 6 klasických lekcí jógy, 2 lekce aromaterapie, polopenze a neomezený odpočinek ve wellness a saunovém světě.',
     highlights: [
-      'Ubytování na 2 noci s polopenzí',
-      '7 klasických lekcí jógy',
-      '1 lekce jógy ve tmě',
+      'Ubytování na 2 noci',
+      'Polopenzi',
+      '6 klasických lekcí jógy',
+      '2 lekce aromaterapie',
       'Neomezený vstup do wellness a saunového světa',
       'Zapůjčení županu',
-      'Místní poplatek v ceně'
+      'Místní poplatek',
+      'Min. počet účastníků: 12'
     ],
     highlightsTitle: 'Cena zahrnuje:',
     ctaText: 'Rezervace emailem',
-    externalLink: 'mailto:straznickejogovani@gmail.com?subject=Rezervace%20-%20Wellness%20pobyt%20s%20j%C3%B3gou%20Luha%C4%8Dovice'
+    externalLink: 'mailto:straznickejogovani@gmail.com?subject=Rezervace%20-%20Wellness%20pobyt%20s%20j%C3%B3gou%20Luha%C4%8Dovice%205.%20-%207.%202.%202027'
   },
   {
     id: 'r-zitkova',
@@ -64,7 +68,7 @@ const RETREATS: RetreatItem[] = [
     priceNote: 'do 31. 12. 2026, potom 4 600 Kč',
     badge: 'Volná místa',
     badgeColor: 'bg-[#65744B]',
-    posterBg: 'bg-[#38281E]',
+    posterBg: 'bg-[#C49D66]',
     image: IMAGES.zitkovaPoster,
     description: 'Víkendový pobyt s jógou v kouzelné a tajuplné krajině Bílých Karpat na Žítkové. Čeká vás harmonická jógová praxe obohacená o aromaterapii, společná procházka malebnou krajinou Žítkovských bohyní, lahodná polopenze a ničím nerušený odpočinek ve vířivce a hotelovém wellness.',
     highlights: [
@@ -80,6 +84,29 @@ const RETREATS: RetreatItem[] = [
     highlightsTitle: 'Cena zahrnuje:',
     ctaText: 'Rezervace emailem',
     externalLink: 'mailto:straznickejogovani@gmail.com?subject=Rezervace%20-%20V%C3%ADkendov%C3%BD%20pobyt%20s%20j%C3%B3gou%20%C5%BD%C3%ADtkov%C3%A1'
+  },
+  {
+    id: 'a-detska-joga',
+    title: 'Den dětské jógy',
+    date: 'Sobota 23. 1. 2027',
+    location: 'Klubovna Orelské jednoty',
+    priceLabel: 'Rezervace:',
+    priceText: 'Každá lekce se rezervuje samostatně',
+    badge: 'Volná místa',
+    badgeColor: 'bg-[#65744B]',
+    posterBg: 'bg-[#3E2C6E]',
+    image: IMAGES.detskaJogaPoster,
+    description: 'Den plný hravého pohybu a jógy pro děti všech věkových kategorií i společného cvičení s rodiči. Akcí vás provedou lektorky Nikola Zichová a Markéta Boťánková.',
+    highlights: [
+      '9:15 Děti s rodiči (1–4 roky)',
+      '10:00 Děti 4–7 let',
+      '11:00 Děti s dospělí (4–7 roků)',
+      '14:00 Děti 8–13 let',
+      '15:00 Děti a dospělí (8–13 let)'
+    ],
+    highlightsTitle: 'Program dne:',
+    ctaText: 'Rezervovat v Reservio',
+    externalLink: 'https://www.reservio.cz/b/straznicke-jogovani'
   },
   {
     id: 'a-indie-beseda',
@@ -275,11 +302,19 @@ export const RetreatsModal: React.FC<RetreatsModalProps> = ({
                                 <div>
                                   <span className="text-xs text-[#56514A]">{retreat.priceLabel || 'Cena:'}</span>
                                   <div className="flex flex-wrap items-baseline gap-x-2">
-                                    <span className="font-serif text-2xl font-bold text-[#24211D]">
-                                      {typeof retreat.price === 'number'
-                                        ? `${retreat.price.toLocaleString('cs-CZ')} Kč`
-                                        : 'Vstup volný'}
-                                    </span>
+                                    {typeof retreat.price === 'number' ? (
+                                      <span className="font-serif text-2xl font-bold text-[#24211D]">
+                                        {`${retreat.price.toLocaleString('cs-CZ')} Kč`}
+                                      </span>
+                                    ) : retreat.priceText ? (
+                                      <span className="text-sm font-semibold text-[#24211D]">
+                                        {retreat.priceText}
+                                      </span>
+                                    ) : (
+                                      <span className="font-serif text-2xl font-bold text-[#24211D]">
+                                        Vstup volný
+                                      </span>
+                                    )}
                                     {retreat.priceNote && (
                                       <span className="text-xs sm:text-sm font-medium text-[#56514A]">
                                         {retreat.priceNote}

@@ -25,7 +25,7 @@ export const Hero: React.FC<HeroProps> = () => {
         <div className="max-w-[250px] xs:max-w-[280px] sm:max-w-[340px] md:max-w-[420px] lg:max-w-[460px] text-white space-y-2.5 sm:space-y-4 md:space-y-5">
           {/* Main Headline H1 - sans font matching body paragraph font size & family, 2 lines */}
           <h1 className="font-sans text-xs sm:text-sm md:text-base font-normal leading-relaxed text-[#ECE8E2] drop-shadow whitespace-pre-line">
-            {'Přijď zpomalit, nadechnout se\na najít rovnováhu.'}
+            {'Přijďte zpomalit, nadechnout se\na najít rovnováhu.'}
           </h1>
 
           {/* Body Paragraph */}
