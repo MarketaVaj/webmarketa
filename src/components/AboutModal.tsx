@@ -11,24 +11,14 @@ interface AboutModalProps {
 
 const courses = [
   {
-    title: 'Vzdělávací program: Instruktor jógy (150 hodin)',
-    year: '2020',
-    issuer: 'Majda agency s.r.o.',
+    title: 'Studium jógy v Indickém Rishikeshi (30 hodin)',
+    year: '2026',
+    issuer: 'Indie',
   },
   {
-    title: 'Principy zdravého pohybu a vývojová kineziologie (20 hodin)',
-    year: '2020',
-    issuer: 'Lenka Oravcová',
-  },
-  {
-    title: 'Seminář Fyziologie a bolesti krční páteře (12 hodin)',
-    year: '2022',
-    issuer: 'Yoga World s.r.o.',
-  },
-  {
-    title: 'Nadstavbový kurz Jóga pro zdravá záda (50 hodin)',
-    year: '2023',
-    issuer: 'Yoga World s.r.o.',
+    title: 'Restorativní jóga (20 hodin)',
+    year: '2026',
+    issuer: 'Karma Škola Jógy',
   },
   {
     title: 'Učitelský trénink Chakra Vinyasa Yoga & Aromatherapy (30 hodin)',
@@ -36,9 +26,24 @@ const courses = [
     issuer: 'DVA JÓGA ATELIÉR',
   },
   {
-    title: 'Restorativní jóga (20 hodin)',
-    year: '2026',
-    issuer: 'Karma Škola Jógy',
+    title: 'Nadstavbový kurz Jóga pro zdravá záda (50 hodin)',
+    year: '2023',
+    issuer: 'Yoga World s.r.o.',
+  },
+  {
+    title: 'Seminář Fyziologie a bolesti krční páteře (12 hodin)',
+    year: '2022',
+    issuer: 'Yoga World s.r.o.',
+  },
+  {
+    title: 'Principy zdravého pohybu a vývojová kineziologie (20 hodin)',
+    year: '2020',
+    issuer: 'Lenka Oravcová',
+  },
+  {
+    title: 'Vzdělávací program: Instruktor jógy (150 hodin)',
+    year: '2020',
+    issuer: 'Majda agency s.r.o.',
   },
   {
     title: 'Yoga & Dance Spring Festival Ostrava – účastník',
