@@ -20,7 +20,7 @@ export const IMAGES = {
   lesson: '/assets/aistudio/tenerife_aafdfe61.jpg',
   journal: '/assets/aistudio/76072_63e040d3.jpg',
   voucher: voucherImage,
-  poster: '/assets/aistudio/Luha_ovice_2027_d47fcd74.png',
+  poster: '/assets/aistudio/Luha_ovice__nor_2027_955ec943.png',
   pobyty: pobytyImage,
   sobotniPoster: sobotniPosterImage,
   outdoor: outdoorImage,
